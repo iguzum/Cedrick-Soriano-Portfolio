@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Portfolio</title>
+</head>
+
+<body>
+    <nav class="nav">
+        <div class="nav-inner">
+            <a class="brand" href="#home">Soriano.</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="intro">
+                <h1 class="name">Cedrick Soriano</h1>
+                <p class="role">Role : Frontend & UI/UX Developer</p>
+                <p class="lead">I create beautiful, user-friendly websites and applications with a focus on modern
+                    design and seamless functionality.</p>
+                <div class="actions">
+                    <a class="btn primary" href="#projects">See Projects</a>
+                </div>
+            </div>
+
+            <div class="photo" aria-hidden="true">
+                <img src="pic.jpg" alt="Cedrick Soriano">
+            </div>
+        </section>
+
+        <section id="about" class="panel">
+            <h2>About</h2>
+            <p>I am a motivated and hardworking student who is passionate about learning new skills and improving myself
+                every day. I enjoy working creatively, solving problems, and taking on challenges that help me grow
+                personally and academically.
+            </p>
+        </section>
+
+        <section id="projects" class="panel">
+            <h2>Projects</h2>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <h3>Simple Calculator</h3>
+                    <p>I built a simple calculator that can perform basic arithmetic operations with a clean and
+                        user-friendly interface.</p>
+                </article>
+
+                <article class="project-card">
+                    <h3>E-commerce Figma Design</h3>
+                    <p>project focused on creating a modern, responsive, and visually appealing website interface using
+                        design and prototyping tools.</p>
+                </article>
+
+                <article class="project-card">
+                    <h3>Portfolio</h3>
+                    <p>This portfolio showcases my projects, skills, and creative works in web design and development
+                        through a clean and professional layout.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="panel">
+            <h2>Contact</h2>
+            <form class="contact-form" action="mailto:email@example.com" method="post" enctype="text/plain">
+                <input id="name" name="name" type="text" placeholder="Your name" required>
+                <textarea id="message" name="message" rows="6" placeholder="Write a short message..."
+                    required></textarea>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn primary">Send</button>
+                </div>
+            </form>
+        </section>
+
+        <footer class="site-footer">
+            <div class="footer-inner">© 2026 Cedrick Soriano Portfolio</div>
+        </footer>
+    </main>
+
+</body>
+
+</html>
